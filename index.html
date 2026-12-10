@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arreva Widget Library | Countdown Demo</title>
+  <style>
+    body { font: 16px/1.5 Arial,sans-serif; max-width: 740px; padding: 32px 18px; margin: auto; }
+    .arreva-countdown { width: 400px; max-width: 100%; margin: 28px auto; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; text-align: center; background: transparent; }
+    .time-number { display: block; font-size: 20px; font-weight: 700; color: #101828; }
+    .time-label { display: block; font-size: 20px; color: #6a7282; }
+    @media(max-width:480px){ .arreva-countdown { gap: 6px; } .time-label { font-size:14px; }}
+  </style>
+  <script src="./countdown/countdown.js" defer></script>
+</head>
+<body>
+  <h1>Arreva Widget Library</h1>
+  <p>Reusable, lightweight widgets for older Liferay sites. Countdown demonstration for March 4, 2027, midnight Eastern Time:</p>
+  <div class="arreva-countdown" data-countdown-target="2027-03-04T00:00:00-05:00" role="timer" aria-label="Time remaining until March 4, 2027">
+    <div><span class="time-number" data-countdown-days>0</span><span class="time-label">Days</span></div>
+    <div><span class="time-number" data-countdown-hours>00</span><span class="time-label">Hours</span></div>
+    <div><span class="time-number" data-countdown-minutes>00</span><span class="time-label">Minutes</span></div>
+    <div><span class="time-number" data-countdown-seconds>00</span><span class="time-label">Seconds</span></div>
+  </div>
+  <p><small>The countdown is for visual display; this demo does not automatically announce every second to screen readers.</small></p>
+</body>
+</html>
